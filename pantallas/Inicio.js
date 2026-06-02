@@ -350,7 +350,7 @@ const estilos = StyleSheet.create({
     width: 45,
     height: 45,
     borderRadius: 25,
-    backgroundColor: colores.verdeazulado,
+    backgroundColor: colores.verdeclaro,
     justifyContent: 'center',
     alignItems: 'center',
     elevation: 4
